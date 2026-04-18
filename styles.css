@@ -1,0 +1,49 @@
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 16px;
+}
+
+.first-section {
+  display: flex;
+  justify-content: center;
+}
+
+img {
+  width: 200px;
+}
+
+.second-section {
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-around;
+}
+
+.img-and-text {
+  width: 200px;
+}
+
+.modal-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer {
+  text-align: center;
+}
